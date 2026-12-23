@@ -35,7 +35,6 @@ pipeline, with a checkpoint before every change and a person approving every pub
 early development. TypeScript and Python.
 [Docs](https://byvfx.github.io/bjorn/)
 
-Currently working on floki and bif.
 
 ### Elsewhere
 
